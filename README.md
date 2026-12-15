@@ -1,5 +1,7 @@
 # go-json (package `fastjson`)
 
+![go-json: a fast JSON library for Go that behaves like encoding/json](assets/social-preview.png)
+
 A JSON library for Go that behaves like `encoding/json` and is measurably
 faster. No dependencies outside the standard library, no assembly, no code
 generation step.
