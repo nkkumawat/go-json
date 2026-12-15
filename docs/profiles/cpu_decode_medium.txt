@@ -1,0 +1,38 @@
+File: bench.test
+Type: cpu
+Time: 2026-12-15 12:19:32 IST
+Duration: 4.55s, Total samples = 5.04s (110.85%)
+Showing nodes accounting for 4.39s, 87.10% of 5.04s total
+Dropped 117 nodes (cum <= 0.03s)
+Showing top 30 nodes out of 113
+      flat  flat%   sum%        cum   cum%
+     1.11s 22.02% 22.02%      1.11s 22.02%  runtime.kevent
+     0.55s 10.91% 32.94%      0.55s 10.91%  runtime.madvise
+     0.50s  9.92% 42.86%      0.50s  9.92%  runtime.pthread_cond_wait
+     0.38s  7.54% 50.40%      0.38s  7.54%  runtime.pthread_kill
+     0.31s  6.15% 56.55%      0.34s  6.75%  github.com/nkkumawat/go-json.(*decodeState).scanString
+     0.22s  4.37% 60.91%      0.22s  4.37%  runtime.usleep
+     0.18s  3.57% 64.48%      0.22s  4.37%  runtime.tryDeferToSpanScan
+     0.16s  3.17% 67.66%      0.16s  3.17%  runtime.pthread_cond_signal
+     0.15s  2.98% 70.63%      0.31s  6.15%  runtime.scanObjectsSmall
+     0.11s  2.18% 72.82%      1.34s 26.59%  github.com/nkkumawat/go-json.(*structDecoder).decode
+     0.10s  1.98% 74.80%      0.13s  2.58%  runtime.mallocgcTiny
+     0.06s  1.19% 75.99%      0.06s  1.19%  github.com/nkkumawat/go-json.(*decodeState).readFloat
+     0.06s  1.19% 77.18%      0.06s  1.19%  runtime.memequal
+     0.06s  1.19% 78.37%      0.06s  1.19%  runtime.memmove
+     0.05s  0.99% 79.37%      0.15s  2.98%  runtime.scanObject
+     0.04s  0.79% 80.16%      1.05s 20.83%  github.com/nkkumawat/go-json.(*decBuilder).sliceDecoder.func2
+     0.03s   0.6% 80.75%      0.35s  6.94%  github.com/nkkumawat/go-json.(*decodeState).decString
+     0.03s   0.6% 81.35%      0.03s   0.6%  github.com/nkkumawat/go-json.skipWS (inline)
+     0.03s   0.6% 81.94%      0.03s   0.6%  runtime.extractHeapBitsSmall
+     0.03s   0.6% 82.54%      0.03s   0.6%  runtime.getMCache (inline)
+     0.03s   0.6% 83.13%      0.03s   0.6%  runtime.nanotime1
+     0.03s   0.6% 83.73%      0.03s   0.6%  runtime.pthread_cond_timedwait_relative_np
+     0.03s   0.6% 84.33%      0.07s  1.39%  runtime.wbBufFlush1
+     0.02s   0.4% 84.72%      0.25s  4.96%  github.com/nkkumawat/go-json.(*decodeState).readStringBytes
+     0.02s   0.4% 85.12%      0.28s  5.56%  github.com/nkkumawat/go-json.mapStrDecoder[go.shape.string].func1
+     0.02s   0.4% 85.52%      0.17s  3.37%  reflect.Value.Grow
+     0.02s   0.4% 85.91%      0.21s  4.17%  runtime.lock2
+     0.02s   0.4% 86.31%      0.03s   0.6%  runtime.mallocgcSmallScanHeader
+     0.02s   0.4% 86.71%      0.11s  2.18%  runtime.mallocgcSmallScanNoHeader
+     0.02s   0.4% 87.10%      0.09s  1.79%  runtime.mapassign_faststr

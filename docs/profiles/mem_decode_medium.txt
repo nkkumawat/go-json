@@ -1,0 +1,22 @@
+File: bench.test
+Type: alloc_space
+Time: 2026-12-15 12:19:06 IST
+Showing nodes accounting for 93017.48kB, 98.17% of 94754.97kB total
+Dropped 271 nodes (cum <= 473.77kB)
+Showing top 15 nodes out of 61
+      flat  flat%   sum%        cum   cum%
+42626.25kB 44.99% 44.99% 42626.25kB 44.99%  reflect.growslice
+20839.50kB 21.99% 66.98% 23365.59kB 24.66%  github.com/nkkumawat/go-json.mapStrDecoder[go.shape.string].func1
+15077.80kB 15.91% 82.89% 15078.27kB 15.91%  github.com/nkkumawat/go-json.(*decodeState).readString
+ 4104.75kB  4.33% 87.22%  4104.75kB  4.33%  github.com/nkkumawat/go-json/benchmarks.init.func1.2
+ 2695.75kB  2.84% 90.07%  2695.75kB  2.84%  bytes.growSlice
+ 2568.03kB  2.71% 92.78%  7376.90kB  7.79%  encoding/json.Marshal
+ 1204.53kB  1.27% 94.05%  1204.53kB  1.27%  reflect.unsafe_New
+ 1152.30kB  1.22% 95.27%  1152.30kB  1.22%  runtime/pprof.StartCPUProfile
+ 1143.06kB  1.21% 96.47%  2032.27kB  2.14%  encoding/json.mapEncoder.encode
+     648kB  0.68% 97.16%  1171.88kB  1.24%  compress/flate.NewWriter (inline)
+     472kB   0.5% 97.65%  1630.20kB  1.72%  github.com/nkkumawat/go-json/benchmarks.init.func1
+     320kB  0.34% 97.99%   523.88kB  0.55%  compress/flate.(*compressor).init
+  122.71kB  0.13% 98.12%  1347.06kB  1.42%  runtime/pprof.(*profileBuilder).emitLocation
+   33.01kB 0.035% 98.16%   782.69kB  0.83%  regexp.compile
+    9.79kB  0.01% 98.17%  7181.24kB  7.58%  github.com/nkkumawat/go-json/benchmarks.BenchmarkUnmarshal
